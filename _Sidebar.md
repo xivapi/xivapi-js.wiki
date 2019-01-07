@@ -1,4 +1,7 @@
+Home
 * [[Home|Home]]
 * [[API|API]]
-  * [[Search|Search]]
-  * [[Character|Character]]
+
+Categories:
+* [[Search|Search]]
+* [[Character|Character]]
