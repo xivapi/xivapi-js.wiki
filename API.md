@@ -1,6 +1,4 @@
-# API
-
-## Initialization
+# Initialization
 a
-### Global Parameters
+## Global Parameters
 Used for all requests, can be overridden.
