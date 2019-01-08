@@ -1,10 +1,46 @@
-# Initialization
-a
-## Global Parameters
-Used for all requests, can be overridden.
+## Initialization
+
+### Global Parameters
+An optional object that can be given during definition. These parameters are passed on pretty much all requests, but can be overridden if you pass a parameter again for a specific request.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+language | string | 'en' | Language to fetch results in
+staging | bool | false | Use the staging server
+
 
 ## General Structures
+### Status
+All responses from `get()` requests contain a `status` object with some information about the given result.
+
+Name | Type | Description
+--- | --- | ---
+ok | bool | Returns `true` for a successful request, or `false` when something went wrong.
+id | int | The state ID retrieved from the Info structure. See below.
+state | string | The name of the state retrieved from the Info structure. See below.
+updated | Date | The time this resource was last updated.
+
+Example:
+```
+status: {
+  ok: false,
+  id: 3,
+  state: 'STATE_NOT_FOUND',
+  updated: 2019-01-08T10:46:06.000Z
+}
+```
 ### Info
+This is what the `state` and `id` fields mean:
+
+State | Value | Information
+--- | --- | ---
+STATE_NONE | 0 | Content is not on XIVAPI and will not be added via this request.
+STATE_ADDING | 1 | Content does not exist on the API and needs adding. The Payload should be empty if this state is provided. It should take 2 minutes or less to add the content.
+STATE_CACHED | 2 | Content exists in the system and you're being provided a cached response.
+STATE_NOT_FOUND | 3 | Content does not exist on The Lodestone.
+STATE_BLACKLIST | 4 | Content has been Blacklisted. No data can be obtained via the API for any application.
+STATE_PRIVATE | 5 | Content is private on lodestone, ask the owner to make the content public and then try again!
+
 ```
 "Info": {
   "Achievements": null,
@@ -15,16 +51,6 @@ Used for all requests, can be overridden.
 }
 ```
 
-TODO: Move state per-request higher up for universal access
-
-State | Value | Information
---- | --- | ---
-STATE_NONE | 0 | Content is not on XIVAPI and will not be added via this request.
-STATE_ADDING | 1 | Content does not exist on the API and needs adding. The Payload should be empty if this state is provided. It should take 2 minutes or less to add the content.
-STATE_CACHED | 2 | Content exists in the system and you're being provided a cached response.
-STATE_NOT_FOUND | 3 | Content does not exist on The Lodestone.
-STATE_BLACKLIST | 4 | Content has been Blacklisted. No data can be obtained via the API for any application.
-STATE_PRIVATE | 5 | Content is private on lodestone, ask the owner to make the content public and then try again!
 ### Pagination
 For calls that support pages (like search, etc) the returned object contains has a `Pagination` element that looks like this:
 ```
@@ -38,3 +64,4 @@ For calls that support pages (like search, etc) the returned object contains has
     "ResultsTotal": 1168   //total number of results
 }
 ```
+You can use this and the `page` [[request parameter|]] to effectively navigate through content.
