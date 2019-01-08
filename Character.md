@@ -1,3 +1,9 @@
+# .search(_name_, _params_)
+> <https://xivapi.com/docs/Character#search>
+
+# .get(_id_, _params_)
+> <https://xivapi.com/docs/Character#character>
+
 # .verification(_id_, _token_)
 > <https://xivapi.com/docs/Character#verification>
 
@@ -16,3 +22,7 @@ Example:
 > character.verification(8354659)
 'Hello!'
 ```
+
+# .update(_id_)
+> <https://xivapi.com/docs/Character#update>
+
