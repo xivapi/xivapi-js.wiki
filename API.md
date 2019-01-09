@@ -18,8 +18,8 @@ All responses from `get()` requests contain a `status` object with some informat
 Name | Type | Description
 --- | --- | ---
 ok | bool | Returns `true` for a successful request, or `false` when something went wrong.
-id | int | The state ID retrieved from the Info structure. See below.
-state | string | The name of the state retrieved from the Info structure. See below.
+id | int | The state ID retrieved from the Info structure. See [[Info\|API#Info]].
+state | string | The name of the state retrieved from the Info structure. See [[Info\|API#Info]].
 updated | Date | The time this resource was last updated.
 
 Example:
@@ -32,7 +32,7 @@ status: {
 }
 ```
 ### Info
-This is what the `state` and `id` fields mean:
+Status is derived from the Info field, which holds information about the resource that was accessed given by XIVAPI. ((more about the structure and holding related types))
 
 State | Value | Information
 --- | --- | ---
@@ -54,7 +54,7 @@ STATE_PRIVATE | 5 | Content is private on lodestone, ask the owner to make the c
 ```
 
 ### Pagination
-For calls that support pages (like search, etc) the returned object contains has a `Pagination` element that looks like this:
+For calls that support pages (like search, etc) the returned object contains a `Pagination` element that looks like this:
 ```
 "Pagination": {
     "Page": 1,             //current page
