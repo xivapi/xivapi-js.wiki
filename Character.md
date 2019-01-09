@@ -1,10 +1,14 @@
-# .search(_name_, _params_)
+# .search(name, _params_)
 > <https://xivapi.com/docs/Character#search>
 
-# .get(_id_, _params_)
+***
+
+# .get(id, _params_)
 > <https://xivapi.com/docs/Character#character>
 
-# .verification(_id_, _token_)
+***
+
+# .verification(id, _token_)
 > <https://xivapi.com/docs/Character#verification>
 
 Check a user's lodestone bio. If no token is provided, will simply return the bio text.
@@ -15,14 +19,20 @@ Parameter | Type | Optional | Description
 id | int | ✕ | The ID of the user to look for.
 token | string | ✓ | The token to test against.
 
-Returns: string OR bool
-
 Example:
 ```
 > character.verification(8354659)
 'Hello!'
 ```
+> Returns: string OR boolean
 
-# .update(_id_)
+***
+
+# .update(id)
 > <https://xivapi.com/docs/Character#update>
 
+Request for a character to be put at the front of the update queue. Returns `true` if successful, `false` otherwise.
+
+More info on what this does [on XIVAPI](https://xivapi.com/docs/Character#update).
+
+> Returns: boolean
