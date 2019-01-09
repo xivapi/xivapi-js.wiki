@@ -1,7 +1,9 @@
 ## Initialization
 
 ### Global Parameters
-An optional object that can be given during initialization. These parameters are passed on pretty much all requests, but can be overridden if you pass a parameter again for a specific request.
+An optional object that can be given during initialization. These parameters are passed on pretty much all requests if set, but you can override them on requests that take a param object.
+
+For example, if you define `language: 'ja'` in the global parameters, using `search("Ifrit")` will return results in Japanese, but doing `search("Ifrit", {language: 'fr'})` will give results in French.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
