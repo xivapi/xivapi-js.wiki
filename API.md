@@ -1,7 +1,7 @@
 ## Initialization
 
 ### Global Parameters
-An optional object that can be given during definition. These parameters are passed on pretty much all requests, but can be overridden if you pass a parameter again for a specific request.
+An optional object that can be given during initialization. These parameters are passed on pretty much all requests, but can be overridden if you pass a parameter again for a specific request.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
@@ -65,3 +65,26 @@ For calls that support pages (like search, etc) the returned object contains has
 }
 ```
 You can use this and the `page` [[request parameter|]] to effectively navigate through content.
+
+## Usage
+
+All API methods return Promises, so you can handle their output in one of two ways:
+
+**`then`/`catch` methods:**
+```
+xiv.search("Shroud Cherry Sapling").then((response) => {
+  // do something with the response
+}).catch((error) => {
+  // do something with the error
+})
+```
+
+**using `await` with `try`/`catch` blocks in an async function**
+```
+try {
+  let response = await xiv.search("Shroud Cherry Sapling")
+  // do something with the response
+} catch(error) {
+  // do something with the error
+}
+```
