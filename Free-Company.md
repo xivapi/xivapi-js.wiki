@@ -15,7 +15,7 @@ page | string | ✓ | The page to navigate to. See [[Pagination\|API#pagination]
 ***
 
 # .get(id, _params_)
-> <https://xivapi.com/docs/Character#character>
+> <https://xivapi.com/docs/Free-Company#free-company>
 
 Get a Free Company from its id.
 
