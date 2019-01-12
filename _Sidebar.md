@@ -4,7 +4,7 @@ Home
 
 Categories:
 * [[Search|Search]]
-* [[Content|Content]]
+* [[Data|Data]]
 * [[Character|Character]]
 * [[Free Company|Free Company]]
 * [[Linkshell|Linkshell]]
