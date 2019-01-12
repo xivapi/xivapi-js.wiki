@@ -7,8 +7,8 @@ For example, if you define `language: 'ja'` in the global parameters, using `sea
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-language | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language)
-staging | bool | false | Use the staging server
+language | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language).
+staging | bool | false | Use the XIVAPI staging server.
 
 
 ## General Structures
