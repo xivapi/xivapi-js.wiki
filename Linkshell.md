@@ -14,7 +14,7 @@ page | string | ✓ | The page to navigate to. See [[Pagination\|API#pagination]
 
 ***
 
-# .get(id, _params_)
+# .get(id)
 > <https://xivapi.com/docs/Linkshell#linkshell>
 
 Get a Linkshell from its id.
