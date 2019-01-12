@@ -20,3 +20,5 @@ page | string | ✓ | The page to navigate to. See [[Pagination\|API#pagination]
 Get a Linkshell from its id.
 
 > Returns: { Linkshell, Info }
+
+***
