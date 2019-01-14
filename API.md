@@ -3,7 +3,7 @@
 ### Global Parameters
 An optional object that can be provided during initialization. These parameters are passed on pretty much all requests if set, but you can override them (except for `staging`) on requests that take a param object.
 
-For example, if you define `language: 'ja'` in the global parameters, using `search("Ifrit")` will return results in Japanese but doing `search("Ifrit", {language: 'fr'})` will give results in French, despite the global setting.
+For example, if you define `language: 'ja'` in the global parameters, using `search("Ifrit")` will return results in Japanese but doing `search("Ifrit", {language: 'fr'})` will give results in French, ignoring the global setting.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
