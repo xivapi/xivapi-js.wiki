@@ -1,14 +1,15 @@
 ## Initialization
 
 ### Global Parameters
-An optional object that can be given during initialization. These parameters are passed on pretty much all requests if set, but you can override them on requests that take a param object.
+An optional object that can be provided during initialization. These parameters are passed on pretty much all requests if set, but you can override them (except for `staging`) on requests that take a param object.
 
-For example, if you define `language: 'ja'` in the global parameters, using `search("Ifrit")` will return results in Japanese, but doing `search("Ifrit", {language: 'fr'})` will give results in French.
+For example, if you define `language: 'ja'` in the global parameters, using `search("Ifrit")` will return results in Japanese but doing `search("Ifrit", {language: 'fr'})` will give results in French, despite the global setting.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-language | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language).
-staging | bool | false | Use the XIVAPI staging server.
+[staging](https://staging.xivapi.com/docs) | bool | false | Use the XIVAPI staging server, like the rebel you are.
+[language](https://xivapi.com/docs/Common-Features#language) | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language).
+[snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns all results in lower_snake_case rather than UpperCase, which is the default.
 
 
 ## General Structures
@@ -81,7 +82,7 @@ xiv.search("Shroud Cherry Sapling").then((response) => {
 })
 ```
 
-**using `await` with `try`/`catch` blocks in an async function**
+**using `await` with `try`/`catch` blocks in an async function:**
 ```
 try {
   let response = await xiv.search("Shroud Cherry Sapling")
