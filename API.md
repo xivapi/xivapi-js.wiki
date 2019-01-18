@@ -7,9 +7,9 @@ For example, if you define `language: 'ja'` in the global parameters, using `sea
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-[staging](https://staging.xivapi.com/docs) | bool | false | Use the XIVAPI staging server, like the rebel you are.
+[staging](https://staging.xivapi.com/docs) | bool | false | Use the XIVAPI staging server (https://staging.xivapi.com), like the rebel you are.
 [language](https://xivapi.com/docs/Common-Features#language) | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language).
-[snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns all results in lower_snake_case rather than UpperCase, which is the default.
+[snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns all results in lower_snake_case rather than UpperCase.
 
 
 ## General Structures
