@@ -5,10 +5,10 @@ Search for a Free Company by name.
 
 Params object:
 
-Parameter | Type | Optional | Description
---- | --- | --- | ---
-server | string | ✓ | The server to search in.
-page | string | ✓ | The page to navigate to. See [[Pagination\|API#pagination]].
+Parameter | Type | Description
+--- | --- | ---
+server | string | The server to search in.
+page | string | The page to navigate to. See [[Pagination\|API#pagination]].
 
 > Returns: { [[Pagination|API#Pagination]], Results: Array }
 
@@ -25,6 +25,7 @@ Parameter | Type | Description
 --- | --- | ---
 extended | boolean | Extend out the data IDs to useful objects.
 data | **CSV*** | Request more data types.
+columns | **CSV*** | Results will only contain specific data. [See more](https://xivapi.com/docs/Common-Features#columns).
 
 > *CSV: accepts either string (e.g. `'Entry1,Entry2,Entry3'`) or array (e.g. `['Entry1', 'Entry2', 'Entry3']`)
 
