@@ -10,13 +10,13 @@ It's just that easy!
 ### Global Parameters
 An optional object that can be provided during initialization. These parameters are passed on pretty much all requests if set, but you can override them (except for `staging`) on requests that take a param object.
 
-For example, if you define `language: 'ja'` in the global parameters, using `search("Ifrit")` will return results in Japanese but doing `search("Ifrit", {language: 'fr'})` will give results in French, ignoring the global setting.
+For example, if you define `language: 'ja'` in the global parameters, using `xiv.search("Ifrit")` will return results in Japanese but doing `xiv.search("Ifrit", {language: 'fr'})` will give results in French, ignoring the global setting.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
 [staging](https://staging.xivapi.com/docs) | bool | false | Use the XIVAPI staging server (https://staging.xivapi.com), like the rebel you are.
 [language](https://xivapi.com/docs/Common-Features#language) | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language).
-[snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns all results in lower_snake_case rather than UpperCase.
+[snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns **all** result fields in lower_snake_case rather than UpperCase.
 
 ```
 const xiv = new XIVAPI('myAPIkey', {
