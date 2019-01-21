@@ -5,12 +5,12 @@ Search for a Linkshell by name.
 
 Params object:
 
-Parameter | Type | Optional | Description
---- | --- | --- | ---
-server | string | ✓ | The server to search in.
-page | string | ✓ | The page to navigate to. See [[Pagination\|API#pagination]].
+Parameter | Type | Description
+--- | --- | ---
+server | string | The server to search in.
+page | string | The page to navigate to. See [[Pagination\|API#pagination]].
 
-> Returns: { Pagination, Results }
+> Returns: { [[Pagination|API#Pagination]], Results }
 
 ***
 
@@ -19,6 +19,6 @@ page | string | ✓ | The page to navigate to. See [[Pagination\|API#pagination]
 
 Get a Linkshell from its id.
 
-> Returns: { Linkshell, Info }
+> Returns: { Linkshell, [[status|API#Status]], [[Info|API#Info]] }
 
 ***
