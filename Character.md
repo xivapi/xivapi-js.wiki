@@ -1,10 +1,37 @@
 # .search(name, _params_)
 > <https://xivapi.com/docs/Character#search>
 
+Search for a character by name.
+
+Params object:
+
+Parameter | Type | Description
+--- | --- | ---
+server | string | The server to search in.
+page | string | The page to navigate to. See [[Pagination\|API#pagination]].
+
+> Returns: { [[Pagination|API#Pagination]], Results: Array }
+
 ***
 
 # .get(id, _params_)
 > <https://xivapi.com/docs/Character#character>
+
+Get a character from its id.
+
+Params object:
+
+Parameter | Type | Description
+--- | --- | ---
+extended | boolean | Extend out data IDs to useful objects.
+data | **CSV*** | Request more data types.
+columns | **CSV*** | Results will only contain specific data. [See more](https://xivapi.com/docs/Common-Features#columns).
+
+> *CSV: accepts either string (e.g. `'Entry1,Entry2,Entry3'`) or array (e.g. `['Entry1', 'Entry2', 'Entry3']`)
+
+See params section on the [XIVAPI entry](https://xivapi.com/docs/Character#character) for more.
+
+> Returns: { Character, [[status|API#Status]], [[Info|API#Info]] }
 
 ***
 
@@ -14,15 +41,12 @@
 Check a user's lodestone bio. If no token is provided, will simply return the bio text.
 If a token is provided, will return true if the token matches the bio, and false if it doesn't.
 
-Parameter | Type | Optional | Description
---- | --- | --- | ---
-id | int | ✕ | The ID of the user to look for.
-token | string | ✓ | The token to test against.
-
 Example:
 ```
 > character.verification(8354659)
 'Hello!'
+> character.verification(8354659, 'Test string')
+false
 ```
 > Returns: string OR boolean
 
