@@ -1,24 +1,45 @@
-# .all()
+# .content()
 > <https://xivapi.com/docs/Game-Data#content>
 
-Search for a Linkshell by name.
+Get an array of all content names.
 
-Params object:
-
-Parameter | Type | Optional | Description
---- | --- | --- | ---
-server | string | ✓ | The server to search in.
-page | string | ✓ | The page to navigate to. See [[Pagination\|API#pagination]].
-
-> Returns: { Pagination, Results }
+> Returns: []string
 
 ***
 
-# .get(id)
-> <https://xivapi.com/docs/Linkshell#linkshell>
+# .list(name, _params_)
+> <https://xivapi.com/docs/Game-Data#lists>
 
-Get a Linkshell from its id.
+Get a paginated list of content for the specified content name.
 
-> Returns: { Linkshell, Info }
+Params object:
+
+Parameter | Type | Description
+--- | --- | ---
+limit | number | Limit the number of results.
+ids | **CSV*** | Filter results down to specific ids.
+page | string | The page to navigate to. See [[Pagination\|API#pagination]].
+
+> *CSV: accepts either string (e.g. `'35,67,201'`) or array (e.g. `[35, 67, 201]`)
+
+> Returns: { [[Pagination|API#Pagination]], Results }
+
+***
+
+# .schema(name)
+> <https://xivapi.com/docs/Game-Data#schema>
+
+Get information on the columns and schema of the given content name.
+
+> Returns: { ColumnCount: number, Columns: Array }
+
+***
+
+# .get(name, id)
+> <https://xivapi.com/docs/Game-Data#data>
+
+Get a specific object from the given content name with the specified ID.
+
+> Returns: Object
 
 ***
