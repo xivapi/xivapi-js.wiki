@@ -1,4 +1,11 @@
 ## Initialization
+```
+const XIVAPI = require('xivapi-js')
+
+const xiv = new XIVAPI('myAPIkey')
+```
+
+It's just that easy!
 
 ### Global Parameters
 An optional object that can be provided during initialization. These parameters are passed on pretty much all requests if set, but you can override them (except for `staging`) on requests that take a param object.
@@ -11,6 +18,12 @@ Name | Type | Default | Description
 [language](https://xivapi.com/docs/Common-Features#language) | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language).
 [snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns all results in lower_snake_case rather than UpperCase.
 
+```
+const xiv = new XIVAPI('myAPIkey', {
+  language: 'ja',
+  snake_case: true
+})
+```
 
 ## General Structures
 ### Status
@@ -25,11 +38,14 @@ updated | Date | The time this resource was last updated.
 
 Example:
 ```
-status: {
-  ok: false,
-  id: 3,
-  state: 'STATE_NOT_FOUND',
-  updated: 2019-01-08T10:46:06.000Z
+{
+  ...
+  status: {
+    ok: false,
+    id: 3,
+    state: 'STATE_NOT_FOUND',
+    updated: 2019-01-08T10:46:06.000Z
+  }
 }
 ```
 ### Info
@@ -45,11 +61,14 @@ STATE_BLACKLIST | 4 | Content has been Blacklisted. No data can be obtained via 
 STATE_PRIVATE | 5 | Content is private on lodestone, ask the owner to make the content public and then try again!
 
 ```
-"Info": {
-  "Achievements": null,
-  "Character": {
-    "State": 2,
-    "Updated": 1546877725
+{
+  ...
+  Info: {
+    Achievements: null,
+    Character: {
+      State: 2,
+      Updated: 1546877725
+    }
   }
 }
 ```
@@ -57,14 +76,17 @@ STATE_PRIVATE | 5 | Content is private on lodestone, ask the owner to make the c
 ### Pagination
 For calls that support pages (like search, etc) the returned object contains a `Pagination` element that looks like this:
 ```
-"Pagination": {
-    "Page": 1,             //current page
-    "PageNext": 2,         //next page, if applicable
-    "PagePrevious": null,  //previous page, if applicable
-    "PageTotal": 12,       //total number of pages
-    "Results": 100,        //number of results in this page
-    "ResultsPerPage": 100, //number of results per page
-    "ResultsTotal": 1168   //total number of results
+{
+  ...
+  Pagination: {
+    Page: 1,             //current page
+    PageNext: 2,         //next page, if applicable
+    PagePrevious: null,  //previous page, if applicable
+    PageTotal: 12,       //total number of pages
+    Results: 100,        //number of results in this page
+    ResultsPerPage: 100, //number of results per page
+    ResultsTotal: 1168   //total number of results
+  }
 }
 ```
 You can use this and the `page` [[request parameter|]] to effectively navigate through content.
