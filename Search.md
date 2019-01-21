@@ -16,15 +16,16 @@ By passing an object instead of a string as the input, you can use XIVAPI's Adva
 Parameter | Type | Methods | Description
 --- | --- | --- | ---
 lore | boolean | String & JSON | Only search using the [lore endpoint](https://xivapi.com/docs/Search#lore).
-indexes | **CSV*** | String & JSON | Search in specific indexes.
-columns | **CSV*** | String ? | Results will only contain specific data. [See more](https://xivapi.com/docs/Common-Features#columns).
+indexes | **CSV*** | String & JSON | Search a specific series of indexes.
+filters | **CSV*** | String | Search using a comma-separated list of filters. [See more](https://xivapi.com/docs/Search#filters).
+columns | **CSV*** | String | Results will only contain specific data. [See more](https://xivapi.com/docs/Common-Features#columns).
 string_algo | string | String | Search algorithm to use for string matching.
 string_column | string | String | Column to use in string searches.
 sort_field | string | String | Field to sort results by.
 sort_order| string | String | Order the sort_field by a specific direction, either `asc` or `desc`.
 limit | int | String | Limit the number of results (1 to 100).
 
-> *CSV: accepts either string `'Achievement,Title,Action,CraftAction'` or array `['Achievement', 'Title', 'Action', 'CraftAction']`
+> *CSV: accepts either string (e.g. `'Achievement,Title,Action,CraftAction'`) or array (e.g. `['Achievement', 'Title', 'Action', 'CraftAction']`)
 
 See the Params section in [the XIVAPI doc page](https://xivapi.com/docs/Search#search) for more on the different parameters, including possible values.
 
