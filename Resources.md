@@ -1,7 +1,4 @@
-# Resources
-Path: `xiv.resources`
-
-## .languages
+# .languages
 > <https://xivapi.com/docs/Common-Features#language>
 
 List available language codes.
@@ -13,7 +10,7 @@ List available language codes.
 
 ***
 
-## .datacenters
+# .datacenters
 > <https://xivapi.com/docs/Game-Data#data-center>
 
 List servers grouped by datacenter.
@@ -32,7 +29,7 @@ List servers grouped by datacenter.
 
 ***
 
-## .servers
+# .servers
 > <https://xivapi.com/docs/Game-Data#servers>
 
 List all servers.
