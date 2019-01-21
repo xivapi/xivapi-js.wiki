@@ -10,7 +10,7 @@ Parameter | Type | Optional | Description
 server | string | ✓ | The server to search in.
 page | string | ✓ | The page to navigate to. See [[Pagination\|API#pagination]].
 
-> Returns: { Pagination, Results }
+> Returns: { [[Pagination|API#Pagination]], Results: Array }
 
 ***
 
@@ -21,11 +21,15 @@ Get a Free Company from its id.
 
 Params object:
 
-Parameter | Type | Optional | Description
---- | --- | --- | ---
-extended | boolean | ✓ | 
-data | array | ✓ | 
+Parameter | Type | Description
+--- | --- | ---
+extended | boolean | Extend out the data IDs to useful objects.
+data | **CSV*** | Request more data types.
 
-> Returns: { FreeCompany, Info }
+> *CSV: accepts either string (e.g. `'Entry1,Entry2,Entry3'`) or array (e.g. `['Entry1', 'Entry2', 'Entry3']`)
+
+See params section on the [XIVAPI entry](https://xivapi.com/docs/Free-Company#free-company) for more.
+
+> Returns: { FreeCompany, [[status|API#Status]], [[Info|API#Info]] }
 
 ***
