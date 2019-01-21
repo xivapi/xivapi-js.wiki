@@ -1,8 +1,8 @@
-Home
-* [[Home|Home]]
-* [[API|API]]
+[[Home|Home]]
 
-Categories:
+[[API|API]]
+
+Properties
 * [[Search|Search]]
 * [[Data|Data]]
 * [[Character|Character]]
@@ -11,3 +11,4 @@ Categories:
 * [[PVP Team|PVP Team]]
 * [[Lodestone|Lodestone]]
 * [[Market|Market]]
+* [[Resources|Resources]]
