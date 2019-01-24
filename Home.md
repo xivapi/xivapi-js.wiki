@@ -32,8 +32,8 @@ All responses from `get()` requests contain a `status` object with some informat
 Name | Type | Description
 --- | --- | ---
 ok | bool | Returns `true` for a successful request, or `false` when something went wrong.
-id | int | The state ID retrieved from the Info structure. See [[Info\|API#Info]].
-state | string | The name of the state retrieved from the Info structure. See [[Info\|API#Info]].
+id | int | The state ID retrieved from the Info structure. See [Info](#Info).
+state | string | The name of the state retrieved from the Info structure. See [Info](#Info).
 updated | Date | The time this resource was last updated.
 
 Example:
