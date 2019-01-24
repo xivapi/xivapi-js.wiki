@@ -1,3 +1,7 @@
+```
+xiv.data
+```
+
 # .content()
 > <https://xivapi.com/docs/Game-Data#content>
 
@@ -18,11 +22,11 @@ Parameter | Type | Description
 --- | --- | ---
 limit | number | Limit the number of results.
 ids | **CSV*** | Filter results down to specific ids.
-page | string | The page to navigate to. See [[Pagination\|API#pagination]].
+page | string | The page to navigate to. See [[Pagination\|Home#pagination]].
 
 > *CSV: accepts either string (e.g. `'35,67,201'`) or array (e.g. `[35, 67, 201]`)
 
-> Returns: { [[Pagination|API#Pagination]], Results }
+> Returns: { [[Pagination|Home#Pagination]], Results }
 
 ***
 
