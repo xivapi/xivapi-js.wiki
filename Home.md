@@ -89,7 +89,7 @@ For calls that support pages (like search, etc) the returned object contains a `
   }
 }
 ```
-You can use this and the `page` [[request parameter|]] to effectively navigate through content.
+You can use this and the `page` request parameter to effectively navigate through content.
 
 ## Usage
 
