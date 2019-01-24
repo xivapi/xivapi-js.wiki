@@ -1,3 +1,6 @@
+```
+xiv.lodestone()
+```
 # .lodestone()
 > <https://xivapi.com/docs/Lodestone>
 
