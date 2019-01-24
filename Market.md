@@ -1,3 +1,6 @@
+```
+xiv.market
+```
 # .prices(id, server, _params_)
 > <https://xivapi.com/docs/Market#prices>
 
