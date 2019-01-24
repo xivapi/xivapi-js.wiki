@@ -1,3 +1,6 @@
+```
+xiv.pvpteam
+```
 # .search(name, _params_)
 > <https://xivapi.com/docs/PVP-Team#search>
 
@@ -8,9 +11,9 @@ Params object:
 Parameter | Type | Description
 --- | --- | ---
 server | string | The server to search in.
-page | string | The page to navigate to. See [[Pagination\|API#pagination]].
+page | string | The page to navigate to. See [[Pagination\|Home#pagination]].
 
-> Returns: { [[Pagination|API#Pagination]], Results: Array }
+> Returns: { [[Pagination|Home#Pagination]], Results: Array }
 
 ***
 
@@ -19,6 +22,6 @@ page | string | The page to navigate to. See [[Pagination\|API#pagination]].
 
 Get a PvP Team from its id.
 
-> Returns: { PvPTeam, Linkshell, [[status|API#Status]], [[Info|API#Info]] }
+> Returns: { PvPTeam, Linkshell, [[status|Home#Status]], [[Info|Home#Info]] }
 
 ***
