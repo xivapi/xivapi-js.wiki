@@ -1,8 +1,5 @@
 [[Home|Home]]
 
-[[API|API]]
-
-Properties
 * [[Search|Search]]
 * [[Data|Data]]
 * [[Character|Character]]
