@@ -21,7 +21,7 @@ page | string | The page to navigate to. See [[Pagination\|Home#pagination]].
 # .get(id, _params_)
 > <https://xivapi.com/docs/Character#character>
 
-Get a character from its id.
+Get a character from their id.
 
 Params object:
 
