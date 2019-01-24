@@ -1,3 +1,7 @@
+```
+xiv.search()
+```
+
 # .search(input, _params_)
 > <https://xivapi.com/docs/Search>
 
