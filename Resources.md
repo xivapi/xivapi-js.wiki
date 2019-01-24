@@ -1,3 +1,6 @@
+```
+xiv.resources
+```
 # .languages
 > <https://xivapi.com/docs/Common-Features#language>
 
