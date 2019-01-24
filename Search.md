@@ -33,4 +33,4 @@ limit | int | String | Limit the number of results (1 to 100).
 
 See the Params section in [the XIVAPI doc page](https://xivapi.com/docs/Search#search) for more on the different parameters, including possible values.
 
-> Returns: { [[Pagination|API#pagination]], Results }
+> Returns: { [[Pagination|Home#pagination]], Results }
