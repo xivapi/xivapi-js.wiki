@@ -1,3 +1,6 @@
+```
+xiv.linkshell
+```
 # .search(name, _params_)
 > <https://xivapi.com/docs/Linkshell#search>
 
@@ -8,9 +11,9 @@ Params object:
 Parameter | Type | Description
 --- | --- | ---
 server | string | The server to search in.
-page | string | The page to navigate to. See [[Pagination\|API#pagination]].
+page | string | The page to navigate to. See [[Pagination\|Home#pagination]].
 
-> Returns: { [[Pagination|API#Pagination]], Results }
+> Returns: { [[Pagination|Home#Pagination]], Results }
 
 ***
 
@@ -19,6 +22,6 @@ page | string | The page to navigate to. See [[Pagination\|API#pagination]].
 
 Get a Linkshell from its id.
 
-> Returns: { Linkshell, [[status|API#Status]], [[Info|API#Info]] }
+> Returns: { Linkshell, [[status|Home#Status]], [[Info|Home#Info]] }
 
 ***
