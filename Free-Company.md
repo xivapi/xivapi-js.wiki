@@ -1,3 +1,7 @@
+```
+xiv.freecompany
+```
+
 # .search(name, _params_)
 > <https://xivapi.com/docs/Free-Company#search>
 
@@ -8,9 +12,9 @@ Params object:
 Parameter | Type | Description
 --- | --- | ---
 server | string | The server to search in.
-page | string | The page to navigate to. See [[Pagination\|API#pagination]].
+page | string | The page to navigate to. See [[Pagination\|Home#pagination]].
 
-> Returns: { [[Pagination|API#Pagination]], Results: Array }
+> Returns: { [[Pagination|Home#Pagination]], Results: Array }
 
 ***
 
@@ -31,6 +35,6 @@ columns | **CSV*** | Results will only contain specific data. [See more](https:/
 
 See params section on the [XIVAPI entry](https://xivapi.com/docs/Free-Company#free-company) for more.
 
-> Returns: { FreeCompany, [[status|API#Status]], [[Info|API#Info]] }
+> Returns: { FreeCompany, [[status|Home#Status]], [[Info|Home#Info]] }
 
 ***
