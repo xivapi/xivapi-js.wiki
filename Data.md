@@ -7,7 +7,7 @@ xiv.data
 
 Get an array of all content names.
 
-> Returns: []string
+> Returns: [ string ]
 
 ***
 
