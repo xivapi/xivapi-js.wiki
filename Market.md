@@ -1,4 +1,4 @@
-```
+```js
 xiv.market
 ```
 # .prices(id, server, _params_)
