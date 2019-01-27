@@ -1,4 +1,4 @@
-```
+```js
 xiv.resources
 ```
 # .languages
@@ -6,7 +6,7 @@ xiv.resources
 
 List available language codes.
 
-```
+```js
 > xiv.resources.languages
 [ 'en', 'ja', 'de', 'fr', 'cn', 'kr' ]
 ```
@@ -18,7 +18,7 @@ List available language codes.
 
 List servers grouped by datacenter.
 
-```
+```js
 > xiv.resources.datacenters
 {
   Aether: [Array],
@@ -37,7 +37,7 @@ List servers grouped by datacenter.
 
 List all servers.
 
-```
+```js
 > xiv.resources.servers
 [ 'Adamantoise',
   'Aegis',
