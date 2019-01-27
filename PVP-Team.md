@@ -1,4 +1,4 @@
-```
+```js
 xiv.pvpteam
 ```
 # .search(name, _params_)
