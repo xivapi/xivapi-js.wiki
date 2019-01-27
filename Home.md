@@ -1,5 +1,5 @@
 ## Initialization
-```
+```js
 const XIVAPI = require('xivapi-js')
 
 const xiv = new XIVAPI('myAPIkey')
@@ -18,7 +18,7 @@ Name | Type | Default | Description
 [language](https://xivapi.com/docs/Common-Features#language) | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language).
 [snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns **all** result fields in lower_snake_case rather than UpperCase.
 
-```
+```js
 const xiv = new XIVAPI('myAPIkey', {
   language: 'ja',
   snake_case: true
@@ -37,7 +37,7 @@ state | string | The name of the state retrieved from the Info structure. See [I
 updated | Date | The time this resource was last updated.
 
 Example:
-```
+```js
 {
   ...
   status: {
@@ -60,7 +60,7 @@ STATE_NOT_FOUND | 3 | Content does not exist on The Lodestone.
 STATE_BLACKLIST | 4 | Content has been Blacklisted. No data can be obtained via the API for any application.
 STATE_PRIVATE | 5 | Content is private on lodestone, ask the owner to make the content public and then try again!
 
-```
+```js
 {
   ...
   Info: {
@@ -75,7 +75,7 @@ STATE_PRIVATE | 5 | Content is private on lodestone, ask the owner to make the c
 
 ### Pagination
 For calls that support pages (like search, etc) the returned object contains a `Pagination` element that looks like this:
-```
+```js
 {
   ...
   Pagination: {
@@ -96,7 +96,7 @@ You can use this and the `page` request parameter to effectively navigate throug
 All API methods return Promises, so you can handle their output in one of two ways:
 
 **`then`/`catch` methods:**
-```
+```js
 xiv.search("Shroud Cherry Sapling").then((response) => {
   // do something with the response
 }).catch((error) => {
@@ -105,7 +105,7 @@ xiv.search("Shroud Cherry Sapling").then((response) => {
 ```
 
 **using `await` with `try`/`catch` blocks in an async function:**
-```
+```js
 try {
   let response = await xiv.search("Shroud Cherry Sapling")
   // do something with the response
