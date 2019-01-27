@@ -1,4 +1,4 @@
-```
+```js
 xiv.lodestone()
 ```
 # .lodestone()
@@ -6,7 +6,7 @@ xiv.lodestone()
 
 Get the current lodestone state. 
 
-```
+```js
 > let ls = await xiv.lodestone()
 
 > ls.Generated
