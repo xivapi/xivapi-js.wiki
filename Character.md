@@ -1,4 +1,4 @@
-```
+```js
 xiv.character
 ```
 
@@ -46,7 +46,7 @@ Check a user's lodestone bio. If no token is provided, will simply return the bi
 If a token is provided, will return true if the token matches the bio, and false if it doesn't.
 
 Example:
-```
+```js
 > character.verification(8354659)
 'Hello!'
 > character.verification(8354659, 'Test string')
