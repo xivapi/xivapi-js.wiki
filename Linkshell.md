@@ -1,4 +1,4 @@
-```
+```js
 xiv.linkshell
 ```
 # .search(name, _params_)
