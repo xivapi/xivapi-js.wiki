@@ -5,7 +5,7 @@ xiv.search()
 # .search(input, _params_)
 > <https://xivapi.com/docs/Search>
 
-Search all game content (not characters, FCs, etc). There are two ways to do this:
+Search all static game content (not characters, FCs, etc). There are two ways to do this:
 
 ### String method
 
@@ -34,3 +34,38 @@ limit | int | String | Limit the number of results (1 to 100).
 See the Params section in [the XIVAPI doc page](https://xivapi.com/docs/Search#search) for more on the different parameters, including possible values.
 
 > Returns: { [[Pagination|Home#pagination]], Results }
+
+## Examples:
+
+### Search for an item by name, the simple way:
+```js
+> let response = await xiv.search('kote', {snake_case: true})
+
+{
+  pagination:
+   { page: 1,
+     page_next: null,
+     page_prev: null,
+     page_total: 1,
+     results: 61,
+     results_per_page: 100,
+     results_total: 61 },
+  results:
+   [ { id: 17895,
+       icon: 'https://xivapi.com/i/020000/020830.png',
+       name: 'Kote Materials',
+       url: 'https://xivapi.com/Item/17895',
+       url_type: 'Item',
+       _: 'item',
+       _score: 1 },
+     { id: 17896,
+       icon: 'https://xivapi.com/i/044000/044705.png',
+       name: 'Titanium Kote',
+       url: 'https://xivapi.com/Item/17896',
+       url_type: 'Item',
+       _: 'item',
+       _score: 1 }
+      ...
+}
+
+```
