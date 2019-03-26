@@ -20,7 +20,8 @@ Name | Type | Default | Description
 [snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns **all** result fields in lower_snake_case rather than UpperCase.
 
 ```js
-const xiv = new XIVAPI('myAPIkey', {
+const xiv = new XIVAPI({
+  private_key: 'someKey',
   language: 'ja',
   snake_case: true
 })
