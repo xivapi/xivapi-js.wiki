@@ -2,7 +2,7 @@
 ```js
 const XIVAPI = require('xivapi-js')
 
-const xiv = new XIVAPI('myAPIkey')
+const xiv = new XIVAPI()
 ```
 
 It's just that easy!
@@ -14,6 +14,7 @@ For example, if you define `language: 'ja'` in the global parameters, using `xiv
 
 Name | Type | Default | Description
 --- | --- | --- | ---
+private_key | string | undefined | The API key for your account. You can get this from [your XIVAPI account page](https://staging.xivapi.com/account).
 [staging](https://staging.xivapi.com/docs) | bool | false | Use the XIVAPI staging server (https://staging.xivapi.com), like the rebel you are.
 [language](https://xivapi.com/docs/Common-Features#language) | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language).
 [snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns **all** result fields in lower_snake_case rather than UpperCase.
