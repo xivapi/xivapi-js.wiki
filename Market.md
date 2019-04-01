@@ -1,30 +1,24 @@
 ```js
 xiv.market
 ```
-# .prices(id, server, _params_)
-> <https://xivapi.com/docs/Market#prices>
+# .get(ids, _params_)
+> <https://xivapi.com/docs/Market>
 
-Get current listings for an item, based on id and server.
+Get current listings for one or multiple items, from one or multiple servers.
 
-> Returns: { Item, Lodestone, Prices: Array }
+Params:
 
-***
+Parameter | Type | Description
+--- | --- | ---
+servers | **CSV*** | One or more servers. Mandatory, unless if `dc` is defined.
+dc | string | A single datacenter, by name. Can be given instead of `servers`.
+max_history | number | Limit the number of history results returned.
 
-# .history(id, server, _params_)
-> <https://xivapi.com/docs/Market#history>
+> *CSV: accepts either string (e.g. `'Excalibur,Shiva,Zodiark'`) or array (e.g. `['Excalibur', 'Shiva', 'Zodiark']`)
 
-Get the price history for an item, based on id and server.
+Output will be different depending on whether you provide one item id and one server, one item and multiple servers, or multiple items. Check the [XIVAPI market docs](https://xivapi.com/docs/Market) for more on that.
 
-> Returns: { Item, History: Array }
-
-***
-
-# .stock(category, server, _params_)
-> <https://xivapi.com/docs/Market#stock>
-
-Get the list of items and their sale quantity, based on category and server.
-
-> Returns: [ { ID, Item } ]
+> Returns: Varies
 
 ***
 
