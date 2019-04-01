@@ -18,6 +18,7 @@ Name | Type | Default | Description
 [staging](https://staging.xivapi.com/docs) | bool | false | Use the XIVAPI staging server (https://staging.xivapi.com), like the rebel you are.
 [language](https://xivapi.com/docs/Common-Features#language) | string | 'en' | Language to fetch results in, out of [these](https://xivapi.com/docs/Common-Features#language).
 [snake_case](https://xivapi.com/docs/Common-Features#snake_case) | bool | false | Returns **all** result fields in lower_snake_case rather than UpperCase.
+verbose | boolean | false | Logs information on all requests made to the console.
 
 ```js
 const xiv = new XIVAPI({
