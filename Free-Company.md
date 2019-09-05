@@ -35,6 +35,6 @@ columns | **CSV*** | Results will only contain specific data. [See more](https:/
 
 See params section on the [XIVAPI entry](https://xivapi.com/docs/Free-Company#free-company) for more.
 
-> Returns: { FreeCompany, [[status|Home#Status]], [[Info|Home#Info]] }
+> Returns: { FreeCompany }
 
 ***
