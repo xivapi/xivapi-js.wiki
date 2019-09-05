@@ -35,32 +35,4 @@ columns | **CSV*** | Results will only contain specific data. [See more](https:/
 
 See params section on the [XIVAPI entry](https://xivapi.com/docs/Character#character) for more.
 
-> Returns: { Character, [[status|Home#Status]], [[Info|Home#Info]] }
-
-***
-
-# .verification(id, _token_)
-> <https://xivapi.com/docs/Character#verification>
-
-Check a user's lodestone bio. If no token is provided, will simply return the bio text.
-If a token is provided, will return true if the token matches the bio, and false if it doesn't.
-
-Example:
-```js
-> character.verification(8354659)
-'Hello!'
-> character.verification(8354659, 'Test string')
-false
-```
-> Returns: string OR boolean
-
-***
-
-# .update(id)
-> <https://xivapi.com/docs/Character#update>
-
-Request for a character to be put at the front of the update queue. Returns `true` if successful, `false` otherwise.
-
-More info on what this does [on XIVAPI](https://xivapi.com/docs/Character#update).
-
-> Returns: boolean
+> Returns: { Character, [[Info|Home#Info]] }
