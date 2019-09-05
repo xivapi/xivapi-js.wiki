@@ -22,6 +22,6 @@ page | string | The page to navigate to. See [[Pagination\|Home#pagination]].
 
 Get a PvP Team from its id.
 
-> Returns: { PvPTeam, Linkshell, [[status|Home#Status]], [[Info|Home#Info]] }
+> Returns: { PvPTeam, Linkshell }
 
 ***
