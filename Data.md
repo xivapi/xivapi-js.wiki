@@ -38,3 +38,36 @@ Get a specific object from the given content name with the specified ID.
 > Returns: Object
 
 ***
+
+# .servers()
+> <https://xivapi.com/docs/Game-Data#servers>
+List all servers.
+
+```js
+> xiv.data.servers()
+[ 'Adamantoise',
+  'Aegis',
+  'Alexander',
+  'Anima',
+  'Asura',
+  ...
+]
+```
+
+***
+
+# .datacenters()
+> <https://xivapi.com/docs/Game-Data#data-center>
+List servers grouped by datacenter.
+
+```js
+> xiv.data.datacenters()
+{
+  Aether: [Array],
+  Chaos: [Array],
+  Elemental: [Array],
+  Gaia: [Array],
+  Mana: [Array],
+  Primal: [Array]
+}
+```
