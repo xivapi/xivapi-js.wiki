@@ -22,6 +22,6 @@ page | string | The page to navigate to. See [[Pagination\|Home#pagination]].
 
 Get a Linkshell from its id.
 
-> Returns: { Linkshell, [[status|Home#Status]], [[Info|Home#Info]] }
+> Returns: { Linkshell }
 
 ***
