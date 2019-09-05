@@ -13,7 +13,7 @@ Simply use a string as the input to search for. All of the params detailed below
 
 ### JSON method
 
-By passing an object instead of a string as the input, you can use XIVAPI's Advanced ElasticSearch query method for finer control over your searches. You can find more info on how to construct this object on the `Advanced ElasticSearch Queries` section of [the XIVAPI doc entry](https://xivapi.com/docs/Search), and using [the Search Playground](https://xivapi.com/play/search). Note that using this method means that only a few of the entries in the param object will have an effect, as outlined below.
+By passing an object instead of a string as the input, you can use XIVAPI's Advanced ElasticSearch query method for finer control over your searches. You can find more info on how to construct this object on the `Advanced ElasticSearch Queries` section of [the XIVAPI doc entry](https://xivapi.com/docs/Search#advanced), and using [the Search Playground](https://xivapi.com/search/playground). Note that using this method means that only a few of the entries in the param object will have an effect, as outlined below.
 
 ## Params:
 
