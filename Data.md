@@ -30,15 +30,6 @@ page | string | The page to navigate to. See [[Pagination\|Home#pagination]].
 
 ***
 
-# .schema(name)
-> <https://xivapi.com/docs/Game-Data#schema>
-
-Get information on the columns and schema of the given content name.
-
-> Returns: { ColumnCount: number, Columns: Array }
-
-***
-
 # .get(name, id)
 > <https://xivapi.com/docs/Game-Data#data>
 
