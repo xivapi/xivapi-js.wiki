@@ -1,6 +1,6 @@
 ## Initialization
 ```js
-const XIVAPI = require('xivapi-js')
+const XIVAPI = require('@xivapi/js')
 
 const xiv = new XIVAPI()
 ```
